@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "questions": 20,
+  "logits_shape": [
+    1,
+    2,
+    512
+  ],
+  "parameter_counts": {
+    "embeddings": 20480,
+    "attention": 4224,
+    "feedforward": 4192,
+    "normalisation": 192,
+    "output_projection": 16384,
+    "trainable": 45472,
+    "non_trainable": 0,
+    "total": 45472
+  },
+  "api": 200,
+  "frontend": 200
+}
