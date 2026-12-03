@@ -1,0 +1,8 @@
+/* CORTEX instrument panel styles */
+:root {
+  --bg: #0b0d0f;
+  --panel: #12161a;
+  --text: #e2ece9;
+  --accent: #5b9a8b;
+}
+body { background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; }

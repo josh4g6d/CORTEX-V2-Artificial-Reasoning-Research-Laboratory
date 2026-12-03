@@ -1,0 +1,18 @@
+{
+  "test_file": "tests/ui_workstation.py",
+  "platform": "Linux",
+  "browser": "Headless Chromium",
+  "browser_version": "140.0.7339.0",
+  "desktop_viewport": [1440, 900],
+  "mobile_viewport": [390, 844],
+  "elapsed_seconds": 10.626,
+  "tests_run": 5,
+  "passed": true,
+  "journeys": {
+    "test_a_configuration_and_library": "passed",
+    "test_b_run_replay_and_causal": "passed",
+    "test_c_train_and_restore": "passed",
+    "test_d_feature_instrument": "passed",
+    "test_e_phone_layout": "passed"
+  }
+}
